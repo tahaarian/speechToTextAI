@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.sqlite3
+uploads/*
+!uploads/.gitkeep
+.DS_Store
+.idea/
+.vscode/
+models/**/*.onnx
+models/**/*.bin
+models/**/*.tflite
+models/*.pt
+models/*.pth
+models/*.safetensors
